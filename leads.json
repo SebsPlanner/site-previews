@@ -268,5 +268,65 @@
     "status": "found",
     "source": "web search (bio not verified - no Chrome)",
     "domain": "nvflorist.vercel.app"
+  },
+  {
+    "slug": "lvmodernbloom",
+    "name": "LV Modern Bloom Design",
+    "instagram": "lvmodernbloomdesign",
+    "niche": "florist",
+    "date": "2026-11-30",
+    "status": "found",
+    "source": "Zola listing: Las Vegas wedding florist est. Oct 2020; 'website' field is only a gmail address",
+    "domain": "lvmodernbloom.vercel.app"
+  },
+  {
+    "slug": "rootsflowerslv",
+    "name": "Roots Flowers and Events",
+    "instagram": "rootsflowerslv",
+    "niche": "florist",
+    "date": "2026-11-30",
+    "status": "found",
+    "source": "WeddingWire/The Knot: Henderson 89077 wedding florist, no website listed",
+    "domain": "rootsflowerslv.vercel.app"
+  },
+  {
+    "slug": "adriflowers",
+    "name": "LAS VEGAS FLOWERS (Adri)",
+    "instagram": "adri.flowerslv",
+    "niche": "florist",
+    "date": "2026-11-30",
+    "status": "found",
+    "source": "web search (bio not verified - no Chrome)",
+    "domain": "adriflowers.vercel.app"
+  },
+  {
+    "slug": "bestlvblooms",
+    "name": "Best LV Blooms",
+    "instagram": "bestlv.blooms",
+    "niche": "florist",
+    "date": "2026-11-30",
+    "status": "found",
+    "source": "web search (bio not verified - no Chrome)",
+    "domain": "bestlvblooms.vercel.app"
+  },
+  {
+    "slug": "impressivepetals",
+    "name": "Vegas Floral Preservation",
+    "instagram": "impressive.petals",
+    "niche": "florist",
+    "date": "2026-11-30",
+    "status": "found",
+    "source": "web search (bio not verified - no Chrome)",
+    "domain": "impressivepetals.vercel.app"
+  },
+  {
+    "slug": "petalslv",
+    "name": "Petals Floral & Party Design",
+    "instagram": "petals_lv",
+    "niche": "florist",
+    "date": "2026-11-30",
+    "status": "found",
+    "source": "web search (bio not verified - no Chrome)",
+    "domain": "petalslv.vercel.app"
   }
 ]
