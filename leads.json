@@ -328,5 +328,115 @@
     "status": "found",
     "source": "web search (bio not verified - no Chrome)",
     "domain": "petalslv.vercel.app"
+  },
+  {
+    "slug": "yourfloret",
+    "name": "Your Floret",
+    "instagram": null,
+    "niche": "florist",
+    "date": "2026-12-01",
+    "status": "found",
+    "source": "https://www.weddingwire.com/biz/your-floret/8f5d8f627fa54659.html",
+    "notes": "WeddingWire/The Knot: Las Vegas 89117 wedding florist (Hristiana), no website listed; IG not found",
+    "domain": "yourfloret.vercel.app"
+  },
+  {
+    "slug": "bloomsbysirce",
+    "name": "Blooms by Sirce",
+    "instagram": null,
+    "niche": "florist",
+    "date": "2026-12-01",
+    "status": "found",
+    "source": "https://www.weddingwire.com/biz/blooms-by-sirce/e40ffd753afd39b8.html",
+    "notes": "WeddingWire/The Knot/Zola: Las Vegas 89148 wedding florist (Sirce), no website listed; IG not found",
+    "domain": "bloomsbysirce.vercel.app"
+  },
+  {
+    "slug": "nightgardenfloral",
+    "name": "Night Garden Floral",
+    "instagram": null,
+    "niche": "florist",
+    "date": "2026-12-01",
+    "status": "found",
+    "source": "https://www.theknot.com/marketplace/night-garden-floral-las-vegas-nv-2048749",
+    "notes": "The Knot/Carats & Cake: Las Vegas wedding & event florist (Sarah), no website listed; IG not found",
+    "domain": "nightgardenfloral.vercel.app"
+  },
+  {
+    "slug": "jennifersfloral",
+    "name": "Jennifer's Floral Design",
+    "instagram": null,
+    "niche": "florist",
+    "date": "2026-12-01",
+    "status": "found",
+    "source": "https://www.weddingwire.com/biz/jennifers-floral-design/969c56bac084a5de.html",
+    "notes": "WeddingWire/The Knot: North Las Vegas 89031 wedding florist (Jennifer), only an outlook.com email; IG not found",
+    "domain": "jennifersfloral.vercel.app"
+  },
+  {
+    "slug": "floralladylv",
+    "name": "Floral Lady Design Studio",
+    "instagram": null,
+    "niche": "florist",
+    "date": "2026-12-01",
+    "status": "found",
+    "source": "https://www.theknot.com/marketplace/floral-lady-design-studio-llc-las-vegas-nv-2061669",
+    "notes": "The Knot: Las Vegas wedding florist (Anna), no website listed; IG not found",
+    "domain": "floralladylv.vercel.app"
+  },
+  {
+    "slug": "saralunnfloral",
+    "name": "Sara Lunn Floral Studio",
+    "instagram": null,
+    "niche": "florist",
+    "date": "2026-12-01",
+    "status": "found",
+    "source": "https://www.weddingwire.com/biz/cultivate-goods-las-vegas/671d3d0f2dfa75f5.html",
+    "notes": "WeddingWire (formerly Cultivate Goods): Las Vegas 89144 bespoke floral studio (Sara), no website listed; IG not found",
+    "domain": "saralunnfloral.vercel.app"
+  },
+  {
+    "slug": "mybouquetlv",
+    "name": "MyBouquet Las Vegas",
+    "instagram": "mybouquetlv",
+    "niche": "florist",
+    "date": "2026-12-01",
+    "status": "found",
+    "source": "https://www.weddingwire.com/biz/mybouquet-las-vegas-las-vegas/99a6125253af3b17.html",
+    "notes": "WeddingWire: Las Vegas 89147 (Ana), only a square.site page; delivers LV & Henderson; IG @mybouquetlv seen in search, bio not verified",
+    "domain": "mybouquetlv.vercel.app"
+  },
+  {
+    "slug": "idoweddingflowers",
+    "name": "I Do Wedding Flowers",
+    "instagram": null,
+    "niche": "florist",
+    "date": "2026-12-01",
+    "status": "found",
+    "source": "https://www.weddingwire.com/biz/i-do-wedding-flowers-las-vegas/f49fbe62bc2aa346.html",
+    "notes": "WeddingWire: Las Vegas 89143 wedding florist (Jill), Facebook/Pinterest only, no website; IG not found",
+    "domain": "idoweddingflowers.vercel.app"
+  },
+  {
+    "slug": "sweetpeasandteas",
+    "name": "Sweet Pea's and Teas LLC",
+    "instagram": null,
+    "niche": "florist",
+    "date": "2026-12-01",
+    "status": "found",
+    "source": "https://www.zola.com/wedding-vendors/wedding-florists/sweet-peas-and-teas-llc",
+    "notes": "Zola: Las Vegas/Henderson wedding florals + floral backdrop rentals, no website seen (unverified); IG not found",
+    "domain": "sweetpeasandteas.vercel.app"
+  },
+  {
+    "slug": "lvfloraldesigns",
+    "name": "LV Floral Designs",
+    "instagram": null,
+    "niche": "florist",
+    "date": "2026-12-01",
+    "status": "found",
+    "source": "https://www.theknot.com/marketplace/lv-floral-designs-las-vegas-nv-2072910",
+    "notes": "The Knot: Las Vegas (Howard Hughes Pkwy) studio, pickup at studio + delivery & setup, no website listed; IG not found",
+    "domain": "lvfloraldesigns.vercel.app"
   }
 ]
