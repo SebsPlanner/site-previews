@@ -438,5 +438,115 @@
     "source": "https://www.theknot.com/marketplace/lv-floral-designs-las-vegas-nv-2072910",
     "notes": "The Knot: Las Vegas (Howard Hughes Pkwy) studio, pickup at studio + delivery & setup, no website listed; IG not found",
     "domain": "lvfloraldesigns.vercel.app"
+  },
+  {
+    "slug": "floralsbysandi",
+    "name": "Florals by Sandi",
+    "instagram": null,
+    "niche": "florist",
+    "date": "2026-12-02",
+    "status": "found",
+    "source": "https://www.weddingwire.com/biz/florals-by-sandi/1355eaa95dd1b813.html",
+    "notes": "WeddingWire: SW Las Vegas 89178, owner Sandi, Hispanic/Latinx-owned; wedding florist; specialties infinity arches + wedding wreaths; bouquets, boutonnieres, corsages, centerpieces, custom signs; consultations, delivery/setup/cleanup, bulk orders; no website or IG listed (IG not found)",
+    "domain": "floralsbysandi.vercel.app"
+  },
+  {
+    "slug": "dflowerslv",
+    "name": "D Flowers",
+    "instagram": null,
+    "niche": "florist",
+    "date": "2026-12-02",
+    "status": "found",
+    "source": "https://www.weddingwire.com/biz/d-flowers/99f460d572752650.html",
+    "notes": "WeddingWire/Knot: Las Vegas 89117, woman-owned team of local florists; rustic-chic to elegant weddings; bespoke packages; bouquets, centerpieces, aisle/altar, artificial options, wholesale/bulk; delivery+setup; no website or IG listed",
+    "domain": "dflowerslv.vercel.app"
+  },
+  {
+    "slug": "dkfloraldesign",
+    "name": "DK Floral Design",
+    "instagram": null,
+    "niche": "florist",
+    "date": "2026-12-02",
+    "status": "found",
+    "source": "https://www.zola.com/wedding-vendors/wedding-florists/dk-floral-design",
+    "notes": "Zola: Las Vegas; 17 yrs floristry (weddings, film, magazines); elopements, big celebrations, installations; tagline 'Every bloom is chosen with intention, every design made with heart.'; no website or IG listed",
+    "domain": "dkfloraldesign.vercel.app"
+  },
+  {
+    "slug": "scentimentalstems",
+    "name": "Scentimental Stems",
+    "instagram": null,
+    "niche": "florist",
+    "date": "2026-12-02",
+    "status": "found",
+    "source": "https://www.cityof.com/nv/las-vegas/scentimental-stems-4739741",
+    "notes": "Directory listings: Las Vegas florist, same-day delivery for birthdays/anniversaries/sympathy; Mon-Sat 10-5; address differs between listings (W Flamingo 89103 vs La Palma Pkwy 89118); no website/social listed; IG not found",
+    "domain": "scentimentalstems.vercel.app"
+  },
+  {
+    "slug": "tangledtulips",
+    "name": "Tangled Tulips Floral Design",
+    "instagram": null,
+    "niche": "florist",
+    "date": "2026-12-02",
+    "status": "found",
+    "source": "https://www.weddingwire.com/c/nv-nevada/las-vegas/wedding-florists/839-8-rca.html",
+    "notes": "WeddingWire: North Las Vegas; bridal bouquets, vase arrangements, tablescapes; a Knot listing with same name is in Sunland CA - confirm it's the NLV one; no website seen",
+    "domain": "tangledtulips.vercel.app"
+  },
+  {
+    "slug": "desertleis",
+    "name": "Las Vegas Hawaiian Lei / Lei Po'o / Flower Crowns",
+    "instagram": "desert.leis",
+    "niche": "florist",
+    "date": "2026-12-02",
+    "status": "found",
+    "source": "https://www.instagram.com/desert.leis/",
+    "notes": "IG title: Las Vegas Hawaiian leis, lei po'o, flower crowns (florist-adjacent: grads/events); bio/link not verified this run (no browser)",
+    "domain": "desertleis.vercel.app"
+  },
+  {
+    "slug": "potatoflowers",
+    "name": "Las Vegas Florist (potato.flowers)",
+    "instagram": "potato.flowers",
+    "niche": "florist",
+    "date": "2026-12-02",
+    "status": "found",
+    "source": "https://www.instagram.com/potato.flowers/",
+    "notes": "IG titled 'Las Vegas Florist'; surfaced on 'pick up only' search; bio/link not verified this run",
+    "domain": "potatoflowers.vercel.app"
+  },
+  {
+    "slug": "panfloraflowers",
+    "name": "PanFlora Flowers",
+    "instagram": "panfloraflowers",
+    "niche": "florist",
+    "date": "2026-12-02",
+    "status": "found",
+    "source": "https://www.instagram.com/panfloraflowers/",
+    "notes": "IG surfaced in North Las Vegas custom-bouquet search; no website found on web; bio not verified this run",
+    "domain": "panflora.vercel.app"
+  },
+  {
+    "slug": "nevadaflowersandgifts",
+    "name": "Nevada Flowers",
+    "instagram": "nevadaflowersandgifts",
+    "niche": "florist",
+    "date": "2026-12-02",
+    "status": "found",
+    "source": "https://www.instagram.com/nevadaflowersandgifts/",
+    "notes": "IG surfaced for east/north LV zip search (89110/89115/89030/89108/89121); flowers & gifts; no website found; bio not verified this run",
+    "domain": "nevadaflowers.vercel.app"
+  },
+  {
+    "slug": "lvfloral",
+    "name": "𝒴 (lv.floral)",
+    "instagram": "lv.floral",
+    "niche": "florist",
+    "date": "2026-12-02",
+    "status": "found",
+    "source": "https://www.instagram.com/lv.floral/",
+    "notes": "IG surfaced on Las Vegas ramos/bouquets search; display name just '𝒴'; may overlap with lvfloraldesigns (2026-12-01) - check; bio not verified this run",
+    "domain": "lvfloral.vercel.app"
   }
 ]
