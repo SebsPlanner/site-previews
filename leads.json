@@ -548,5 +548,93 @@
     "source": "https://www.instagram.com/lv.floral/",
     "notes": "IG surfaced on Las Vegas ramos/bouquets search; display name just '𝒴'; may overlap with lvfloraldesigns (2026-12-01) - check; bio not verified this run",
     "domain": "lvfloral.vercel.app"
+  },
+  {
+    "slug": "bloomingbelles",
+    "name": "Bloomingbelles (Las Vegas Florist & Rentals)",
+    "instagram": "bloomingbelleslv",
+    "niche": "florist",
+    "date": "2026-12-03",
+    "status": "found",
+    "source": "https://www.theknot.com/marketplace/bloomingbelles-rentals-henderson-nv-2031354",
+    "notes": "Henderson (1010 N Stephanie St per The Knot); family-owned wedding/event company: florals + chair/arch/linen/backdrop rentals, planning; no website on The Knot/WeddingWire; IG bio not verified this run (no Chrome)",
+    "domain": "bloomingbelles.vercel.app"
+  },
+  {
+    "slug": "vegasrose",
+    "name": "Vegas Rose Flowers",
+    "instagram": "vegas_rose_flowers",
+    "niche": "florist",
+    "date": "2026-12-03",
+    "status": "found",
+    "source": "https://www.weddingwire.com/biz/vegas-rose-flowers/2565d44cfc612572.html",
+    "notes": "SW Las Vegas 89148 (Fort Apache Rd per WeddingWire); wedding florist, 18+ yrs per listing; bouquets, centerpieces, ceremony decor, flower crowns, preservation; no website on WeddingWire; IG bio not verified",
+    "domain": "vegasrose.vercel.app"
+  },
+  {
+    "slug": "windmillfloral",
+    "name": "Windmill Floral Expressions",
+    "instagram": "floralexpressionslv",
+    "niche": "florist",
+    "date": "2026-12-03",
+    "status": "found",
+    "source": "https://directory.yext.com/en/windmill-floral-expressions-1838091270",
+    "notes": "SE Las Vegas 89123 storefront (S Eastern Ave); family-owned, 31+ yrs per listing; delivers Las Vegas & Henderson; custom/funeral/wedding/birthday; no website on Yext listing (may have wire-service site - check IG bio)",
+    "domain": "windmillfloral.vercel.app"
+  },
+  {
+    "slug": "nostalgiaflorist",
+    "name": "Nostalgia Florist",
+    "instagram": "nostalgiaflorist",
+    "niche": "florist",
+    "date": "2026-12-03",
+    "status": "found",
+    "source": "https://www.instagram.com/nostalgiaflorist/",
+    "notes": "IG surfaced for Henderson/702 florist search; location and bio NOT verified - confirm Vegas + no website before building",
+    "domain": "nostalgiaflorist.vercel.app"
+  },
+  {
+    "slug": "artamongflowers",
+    "name": "ART among the FLOWERS",
+    "instagram": "artamongtheflowers",
+    "niche": "florist",
+    "date": "2026-12-03",
+    "status": "found",
+    "source": "https://www.instagram.com/artamongtheflowers/",
+    "notes": "IG surfaced for Henderson/702 florist search; location and bio NOT verified",
+    "domain": "artamongflowers.vercel.app"
+  },
+  {
+    "slug": "littleflowershop",
+    "name": "The Little Flower Shop",
+    "instagram": "thelittleflower.shop",
+    "niche": "florist",
+    "date": "2026-12-03",
+    "status": "found",
+    "source": "https://www.instagram.com/thelittleflower.shop/",
+    "notes": "IG surfaced for North Las Vegas florist search; location and bio NOT verified",
+    "domain": "littleflowershop.vercel.app"
+  },
+  {
+    "slug": "florena",
+    "name": "Flowers+Coffee (florenagifts)",
+    "instagram": "florenagifts",
+    "niche": "florist",
+    "date": "2026-12-03",
+    "status": "found",
+    "source": "https://www.instagram.com/florenagifts/",
+    "notes": "IG surfaced for 'Las Vegas, Nevada' florist search; flowers + coffee; location and bio NOT verified",
+    "domain": "florena.vercel.app"
+  },
+  {
+    "slug": "melsfloralvault",
+    "name": "Mel's Floral Vault",
+    "instagram": "mels_floral_vault",
+    "niche": "florist",
+    "date": "2026-12-03",
+    "status": "found",
+    "source": "https://www.instagram.com/mels_floral_vault/",
+    "notes": "IG surfaced for central/east LV zip search (89101/89104/89121/89122/89142/89108); location and bio NOT verified",
+    "domain": "melsfloralvault.vercel.app"
   }
 ]
