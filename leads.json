@@ -636,5 +636,115 @@
     "source": "https://www.instagram.com/mels_floral_vault/",
     "notes": "IG surfaced for central/east LV zip search (89101/89104/89121/89122/89142/89108); location and bio NOT verified",
     "domain": "melsfloralvault.vercel.app"
+  },
+  {
+    "slug": "builderandblooms",
+    "name": "Builder & Blooms",
+    "instagram": "builder_and_blooms",
+    "niche": "florist",
+    "date": "2026-12-04",
+    "status": "found",
+    "source": "https://www.weddingwire.com/biz/builder-blooms/93fafdcf6328c4fd.html",
+    "notes": "Henderson NV 89011; owner Holly (Owner & Principal Designer); tagline 'We create bespoke floral designs for your wedding or event.'; weddings/events: bouquets, boutonnieres, corsages, centerpieces, flower crowns, aisle/altar/chuppah decor; delivery, setup, cleanup, consultations; styles classic/modern/romantic/tropical. WeddingWire shows a website button but no URL; IG bio not verified.",
+    "domain": "builderandblooms.vercel.app"
+  },
+  {
+    "slug": "floralablv",
+    "name": "Floral Lab",
+    "instagram": null,
+    "niche": "florist",
+    "date": "2026-12-04",
+    "status": "found",
+    "source": "https://www.weddingwire.com/biz/floral-lab/6dbbda893fb49b29.html",
+    "notes": "Las Vegas NV 89134 (Summerlin); woman-owned; 'modern floral and event design studio specializing in weddings and special occasions'; event styling (candles, linens, arches, photo zones, centerpieces); hand-delivers across LV incl. same-day (via Floom listing). No website/IG found.",
+    "domain": "floralablv.vercel.app"
+  },
+  {
+    "slug": "roseshack",
+    "name": "Rose Shack Florist",
+    "instagram": null,
+    "niche": "florist",
+    "date": "2026-12-04",
+    "status": "found",
+    "source": "https://weddingwire.com/biz/rose-shack-florist-las-vegas/9aa2f3112cea6d6a.html",
+    "notes": "1105 S Rainbow Blvd, Las Vegas; woman-owned; 25+ years; custom designs for different budgets; bouquets, boutonnieres, corsages, centerpieces, flower crowns, single flowers; delivery/setup. No website/IG found.",
+    "domain": "roseshack.vercel.app"
+  },
+  {
+    "slug": "houseofflowerslv",
+    "name": "House of Flowers",
+    "instagram": null,
+    "niche": "florist",
+    "date": "2026-12-04",
+    "status": "found",
+    "source": "https://www.weddingwire.com/biz/house-of-flowers/3ab1418ef6f2fa4a.html",
+    "notes": "3555 S Fort Apache Rd, Las Vegas 89147; owner Anna; woman-owned; weddings & events, fresh flowers only, gifts & decor; consultations, samples, delivery, setup. Listing mentions a website but none found - verify before building.",
+    "domain": "houseofflowerslv.vercel.app"
+  },
+  {
+    "slug": "tymelesscreations",
+    "name": "Tymeless Creations By Tena",
+    "instagram": null,
+    "niche": "florist",
+    "date": "2026-12-04",
+    "status": "found",
+    "source": "https://www.weddingwire.com/c/nv-nevada/henderson/wedding-florists/8-vendors.html",
+    "notes": "Henderson NV; custom luxury faux florals, bridal accessories, event decor and keepsakes; delivery, setup, consultations. No website/IG found.",
+    "domain": "tymelesscreations.vercel.app"
+  },
+  {
+    "slug": "rosyflowers",
+    "name": "Rosy Flowers Event Design LLC",
+    "instagram": null,
+    "niche": "florist",
+    "date": "2026-12-04",
+    "status": "found",
+    "source": "https://www.theknot.com/marketplace/rosy-flowers-event-design-llc-las-vegas-nv-959708",
+    "notes": "3140 Polaris Ave #40, Las Vegas (near Chinatown); 'Our Business Is Your Design Needs.'; convention designs to traditional wedding arrangements; bouquets, corsages, centerpieces, aisle decor. No website/IG found.",
+    "domain": "rosyflowers.vercel.app"
+  },
+  {
+    "slug": "designsinsilk",
+    "name": "Designs In Silk",
+    "instagram": null,
+    "niche": "florist",
+    "date": "2026-12-04",
+    "status": "found",
+    "source": "https://www.thebash.com/florist/designs-in-silk",
+    "notes": "Henderson NV; custom silk floral design studio run by Roni Ann & Lee Levy since 1999; specialties orchids and Christmas designs. No website/IG found.",
+    "domain": "designsinsilk.vercel.app"
+  },
+  {
+    "slug": "cityblossomslv",
+    "name": "City Blossoms",
+    "instagram": null,
+    "niche": "florist",
+    "date": "2026-12-04",
+    "status": "found",
+    "source": "https://www.theknot.com/marketplace/city-blossoms-las-vegas-nv-951544",
+    "notes": "Las Vegas NV 89118; woman-owned luxury floral studio, fine art floral design for full-service weddings; 'romantic, lush, and organic aesthetic inspired by nature'. No website/IG listed.",
+    "domain": "cityblossomslv.vercel.app"
+  },
+  {
+    "slug": "missdaisylv",
+    "name": "Miss Daisy",
+    "instagram": null,
+    "niche": "florist",
+    "date": "2026-12-04",
+    "status": "found",
+    "source": "https://www.theknot.com/marketplace/miss-daisy-las-vegas-nv-867527",
+    "notes": "3710 W Desert Inn Rd, Las Vegas; owner Jessica Marshall (LV native); since 2014; 'low and lush' style, premium imported flowers; same-day gift delivery, weddings, corporate/social events, fresh flower walls, flower crown activations. No website listed on Knot/WW - verify before building.",
+    "domain": "missdaisylv.vercel.app"
+  },
+  {
+    "slug": "wildmeadows",
+    "name": "Wild Meadows Floral",
+    "instagram": null,
+    "niche": "florist",
+    "date": "2026-12-04",
+    "status": "found",
+    "source": "https://eventplanning.com/florists/las-vegas-nv/wild-meadows-floral",
+    "notes": "8080 Al Carrison St, Las Vegas (southwest); florist; very little public info, no website/IG found - verify it is active before building.",
+    "domain": "wildmeadows.vercel.app"
   }
 ]
