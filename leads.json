@@ -746,5 +746,115 @@
     "source": "https://eventplanning.com/florists/las-vegas-nv/wild-meadows-floral",
     "notes": "8080 Al Carrison St, Las Vegas (southwest); florist; very little public info, no website/IG found - verify it is active before building.",
     "domain": "wildmeadows.vercel.app"
+  },
+  {
+    "slug": "sallydatillo",
+    "name": "Sally Datillo Designs",
+    "instagram": "NelsonDatillo",
+    "niche": "florist",
+    "date": "2026-12-07",
+    "status": "found",
+    "source": "https://www.theknot.com/marketplace/sally-datillo-designs-henderson-nv-2105637",
+    "notes": "Henderson 89015 (824 Anchor Dr); woman-owned wedding/event florist (owner/lead designer Sally Datillo); tagline 'Bringing High-End Design to ALL Price points.'; bouquets, arches, centerpieces, flower crowns, delivery+setup; only website is an unfinished Squarespace placeholder; IG from The Knot (@NelsonDatillo) may be personal - verify.",
+    "domain": "sallydatillo.vercel.app"
+  },
+  {
+    "slug": "scatteredstems",
+    "name": "Scattered Stems",
+    "instagram": null,
+    "niche": "florist",
+    "date": "2026-12-07",
+    "status": "found",
+    "source": "https://www.zola.com/wedding-vendors/wedding-florists/scattered-stems",
+    "notes": "Las Vegas; owner Stacy; 'Not Your Average Bouquet Shop' / 'We don't do basic. We don't do boring. We do you.'; a la carte bouquets, boutonnieres, cake flowers, centerpieces, flower crowns; ships nationwide; no website or IG found - find IG before building.",
+    "domain": "scatteredstems.vercel.app"
+  },
+  {
+    "slug": "bonniesfloral",
+    "name": "Bonnie's Floral Boutique",
+    "instagram": null,
+    "niche": "florist",
+    "date": "2026-12-07",
+    "status": "found",
+    "source": "https://www.westgateresorts.com/blog/10-best-flower-shops-las-vegas",
+    "notes": "Henderson Water Street District, 117 W Atlantic Ave 89015; family-owned since 1986 (Bonnie Roberts); 'Hand-arranged fresh flowers for every occasion.'; arrangements, sympathy sprays/wreaths, gift baskets, subscriptions; same-day Henderson delivery for orders by 2 PM; no website or IG found.",
+    "domain": "bonniesfloral.vercel.app"
+  },
+  {
+    "slug": "buttercupsflowers",
+    "name": "Buttercups Flowers Boutique",
+    "instagram": null,
+    "niche": "florist",
+    "date": "2026-12-07",
+    "status": "found",
+    "source": "https://directory.yext.com/en/buttercups-flowers-boutique-1603549966",
+    "notes": "North Las Vegas, 3315 W Craig Rd Ste 102, 89032; family-owned; floral arrangements and gifts; no website/social listed - verify (sister shop Betty's has a site).",
+    "domain": "buttercupsflowers.vercel.app"
+  },
+  {
+    "slug": "flowerartnlv",
+    "name": "Flower Art",
+    "instagram": null,
+    "niche": "florist",
+    "date": "2026-12-07",
+    "status": "found",
+    "source": "https://assets3.punchbowl.com/vendors/nv-nevada/north-las-vegas/4012176/flower-art",
+    "notes": "North Las Vegas, 2029 E Lake Mead Blvd 89030; phone-only listing, very little public info; verify it is active before building.",
+    "domain": "flowerartnlv.vercel.app"
+  },
+  {
+    "slug": "flowersbyrichard",
+    "name": "Flowers By Richard",
+    "instagram": null,
+    "niche": "florist",
+    "date": "2026-12-07",
+    "status": "found",
+    "source": "https://www.weddingwire.com/biz/flowers-by-richard-las-vegas/51589175906669aa.html",
+    "notes": "Las Vegas 89128 (8725 Red Brook Dr #202, northwest); 'At Flowers By Richard customer service is what we do best.'; fresh + silk flowers for weddings/events, gift baskets, office/home decor; delivery + setup; no website/IG found.",
+    "domain": "flowersbyrichard.vercel.app"
+  },
+  {
+    "slug": "dancingdandelion",
+    "name": "The Dancing Dandelion Flower Shop",
+    "instagram": null,
+    "niche": "florist",
+    "date": "2026-12-07",
+    "status": "found",
+    "source": "https://www.weddingwire.com/reviews/the-dancing-dandelion-flower-shop-las-vegas/3fb97a11e430e092.html",
+    "notes": "Southwest LV, 8520 W Warm Springs Rd #102; family-owned, focus on roses; owner Greg (per review); weddings, bouquets, delivery; no website/IG found.",
+    "domain": "dancingdandelion.vercel.app"
+  },
+  {
+    "slug": "bloomingdreamslv",
+    "name": "Blooming Dreams Floral Studio",
+    "instagram": null,
+    "niche": "florist",
+    "date": "2026-12-07",
+    "status": "found",
+    "source": "https://weddingwire.com/biz/blooming-dreams-floral-studio-las-vegas/50bb45799f0e0cc3.html",
+    "notes": "Las Vegas 89108 (6941 W Megan Ave, northwest); started Feb 2016; flowers for all occasions and events; no website/IG found - verify active.",
+    "domain": "bloomingdreamslv.vercel.app"
+  },
+  {
+    "slug": "flowersofthefield",
+    "name": "Flowers of the Field",
+    "instagram": null,
+    "niche": "florist",
+    "date": "2026-12-07",
+    "status": "found",
+    "source": "https://www.theknot.com/marketplace/flowers-of-the-field-a-floral-boutique-las-vegas-nv-360252",
+    "notes": "9480 S Eastern Ave (Henderson/SE LV); floral boutique; weddings + any occasion; tagline 'Your wedding will have unforgettable pieces of art, as well as a moment that will forever impact lives.'; no website on The Knot (FlowerShopNetwork member - may have a network site, verify).",
+    "domain": "flowersofthefield.vercel.app"
+  },
+  {
+    "slug": "enchantedfloristlv",
+    "name": "Enchanted Florist",
+    "instagram": null,
+    "niche": "florist",
+    "date": "2026-12-07",
+    "status": "found",
+    "source": "https://www.theknot.com/marketplace/enchanted-florist-las-vegas-nv-310265",
+    "notes": "1541 W Oakey Blvd, Las Vegas (central); 'All of our designers are artists and seek to evoke emotion with each creation.'; bouquets, centerpieces, arches, delivery + setup; no website/IG listed - verify active.",
+    "domain": "enchantedfloristlv.vercel.app"
   }
 ]
