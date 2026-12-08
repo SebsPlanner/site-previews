@@ -856,5 +856,93 @@
     "source": "https://www.theknot.com/marketplace/enchanted-florist-las-vegas-nv-310265",
     "notes": "1541 W Oakey Blvd, Las Vegas (central); 'All of our designers are artists and seek to evoke emotion with each creation.'; bouquets, centerpieces, arches, delivery + setup; no website/IG listed - verify active.",
     "domain": "enchantedfloristlv.vercel.app"
+  },
+  {
+    "slug": "blossomsbyangie",
+    "name": "Blossoms by Angie",
+    "instagram": "blossomsbyangie",
+    "niche": "florist",
+    "date": "2026-12-08",
+    "status": "found",
+    "source": "https://www.theknot.com/marketplace/blossoms-by-angie-henderson-nv-234357",
+    "notes": "Henderson; serves all of LV + travel within 100 mi; tagline 'Lets build your dream wedding florals!'; weddings + milestone events, limits to 1-2 events/day; delivers + sets up at venues/hotels; Knot 'website' link is only Facebook; run by Gayle Logan (formerly Blossoms by Gayle - an old blossomsbygayle.com may still exist, verify); IG bio not verified (no Chrome)",
+    "domain": "blossomsbyangie.vercel.app"
+  },
+  {
+    "slug": "prosperandeffect",
+    "name": "Prosper & Effect Floral Designs",
+    "instagram": null,
+    "niche": "florist",
+    "date": "2026-12-08",
+    "status": "found",
+    "source": "https://www.theknot.com/marketplace/prosper-and-effect-floral-designs-las-vegas-nv-2047356",
+    "notes": "'Native American owned and operated floral design shop, located a mile west of the Las Vegas strip'; Native-inspired wedding florals using Mojave Desert materials; bouquets, boutonnieres, corsages, centerpieces, aisle/altar decor, floral preservation; delivery/setup/cleanup; no website/IG listed - find IG",
+    "domain": "prosperandeffect.vercel.app"
+  },
+  {
+    "slug": "luzsblooms",
+    "name": "Luz's Blooms",
+    "instagram": null,
+    "niche": "florist",
+    "date": "2026-12-08",
+    "status": "found",
+    "source": "https://startpage.mapquest.com/us/nevada/luzsblooms-377954409",
+    "notes": "NW Las Vegas 89108; owner Luz; birthdays, weddings, sympathy arrangements; 'Best of BloomNation'; delivery; only a BloomNation storefront, no own site found - find IG",
+    "domain": "luzsblooms.vercel.app"
+  },
+  {
+    "slug": "layersoflovely",
+    "name": "Layers of Lovely",
+    "instagram": null,
+    "niche": "florist",
+    "date": "2026-12-08",
+    "status": "found",
+    "source": "https://www.theknot.com/marketplace/layers-of-lovely-las-vegas-nv-438458",
+    "notes": "Las Vegas & Colorado Springs, travels; 'we truly believe that all of lives moments should be complimented with the natural beauty of flowers.'; bouquets, flower crowns, boutonnieres, centerpieces, aisle decor; delivers to hotel suites, pickup also mentioned in reviews; no website/IG listed - verify still active in LV",
+    "domain": "layersoflovely.vercel.app"
+  },
+  {
+    "slug": "jmflowerslv",
+    "name": "J & M Flowers",
+    "instagram": null,
+    "niche": "florist",
+    "date": "2026-12-08",
+    "status": "found",
+    "source": "https://www.thumbtack.com/nv/north-las-vegas/florists/florist",
+    "notes": "North Las Vegas (89031 area); one-person business, 12 years; event + wedding florals; owner 'strive[s] for perfection' with high-quality flowers and foliage; Thumbtack only, no site found - find IG",
+    "domain": "jmflowerslv.vercel.app"
+  },
+  {
+    "slug": "vegasfloralcreations",
+    "name": "Vegas Floral Creations, LLC",
+    "instagram": null,
+    "niche": "florist",
+    "date": "2026-12-08",
+    "status": "found",
+    "source": "https://www.thumbtack.com/nv/las-vegas/florists/floral-design-services",
+    "notes": "SW Las Vegas (89147 area); wedding + event florals, vase arrangements, sympathy pieces, gift baskets, holiday arrangements, balloon decor; owner designed 13+ yrs in wedding chapels; Thumbtack only, no site found - find IG",
+    "domain": "vegasfloralcreations.vercel.app"
+  },
+  {
+    "slug": "aloha2golv",
+    "name": "Aloha 2 Go Hawaii's",
+    "instagram": null,
+    "niche": "florist",
+    "date": "2026-12-08",
+    "status": "found",
+    "source": "https://startpage.mapquest.com/us/nevada/aloha-2-go-hawaiis-632527862",
+    "notes": "Las Vegas 89103; fresh + silk Hawaiian leis since 1998 for weddings, graduations, events; kukui nut + haku head leis; custom colors/styles; no website listed - lei maker (florist-adjacent); find IG",
+    "domain": "aloha2golv.vercel.app"
+  },
+  {
+    "slug": "opulentblossoms",
+    "name": "Opulent Blossoms",
+    "instagram": null,
+    "niche": "florist",
+    "date": "2026-12-08",
+    "status": "found",
+    "source": "https://www.mapquest.com/us/nevada/opulent-blossoms-363878628",
+    "notes": "Henderson 89014 (N Gibson Rd); floral design studio, custom arrangements for weddings, events, corporate; no website listed; MapQuest showed 'Closed' - VERIFY ACTIVE before building",
+    "domain": "opulentblossoms.vercel.app"
   }
 ]
