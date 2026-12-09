@@ -944,5 +944,38 @@
     "source": "https://www.mapquest.com/us/nevada/opulent-blossoms-363878628",
     "notes": "Henderson 89014 (N Gibson Rd); floral design studio, custom arrangements for weddings, events, corporate; no website listed; MapQuest showed 'Closed' - VERIFY ACTIVE before building",
     "domain": "opulentblossoms.vercel.app"
+  },
+  {
+    "slug": "flowerhouselv",
+    "name": "The flower house LV",
+    "instagram": null,
+    "niche": "florist",
+    "date": "2026-12-09",
+    "status": "found",
+    "source": "https://www.localflower.org/nevada/las-vegas/florist/the-flower-house-lv",
+    "notes": "549 E Sahara Ave #104, Las Vegas 89104; walk-in florist; custom arrangements + bouquets; in-store pickup (delivery not confirmed); no website found - find IG",
+    "domain": "flowerhouselv.vercel.app"
+  },
+  {
+    "slug": "newluminess",
+    "name": "NEwLUMINESS Path Custom Trees & More",
+    "instagram": "newluminess",
+    "niche": "florist-adjacent (artificial cherry blossom trees / event florals)",
+    "date": "2026-12-09",
+    "status": "found",
+    "source": "https://weddingwire.com/biz/newluminess-path-custom-trees-more/25f6a1a6fcd38bda.html",
+    "notes": "Henderson 89074 (Windmill Ln); handcrafted artificial Cherry Blossom trees to sell & rent for weddings, parties, quinceaneras, events; also bouquets, centerpieces, aisle/altar decor; made in USA; delivery + setup; 'website' is only a Facebook page; IG bio not verified (no Chrome)",
+    "domain": "newluminess.vercel.app"
+  },
+  {
+    "slug": "simplyluxelv",
+    "name": "Simply Luxe Events and More!",
+    "instagram": null,
+    "niche": "florist-adjacent (balloon decor + event florist)",
+    "date": "2026-12-09",
+    "status": "found",
+    "source": "https://thumbtack.com/nv/las-vegas/event-decorators/simply-luxe-events-more/service/491201428621926405",
+    "notes": "Las Vegas + surrounding areas; balloon designs, event florist, wedding/event decorating, backdrops, signage, 360 photo booth, candy buffets; 6 yrs, 3 employees; consult by text/phone -> mockup -> contract; no website listed; has IG (handle not shown) - find IG",
+    "domain": "simplyluxelv.vercel.app"
   }
 ]
